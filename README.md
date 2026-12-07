@@ -48,7 +48,7 @@
 
 </div>
 
-## ✦ 快速下载
+## 快速下载
 
 | 获取方式 | 下载地址 | 文件大小 | 说明 |
 | :--- | :--- | :---: | :--- |
@@ -68,7 +68,7 @@
   <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
 </div>
 
-## ✦ 效果对比
+## 效果对比
 
 <div align="center">
 
@@ -82,7 +82,7 @@
   <img src="https://metaknee.neocities.org/Blinkies/graphics/gif-longbuterflyblue.gif" alt="Blue Butterfly Divider">
 </div>
 
-## ✦ 核心特性
+## 核心特性
 
 - **⚡ 免重启即刷即用**：安装脚本在刷入阶段直接写入系统属性，完成后即可直接打开检测软件验证，无需重启。
 - **🔒 开机持久化锁定**：结合静态属性声明与开机自启脚本，防止设备重启后属性值回退导致检测重新报错。
@@ -101,7 +101,7 @@
   <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
 </div>
 
-## ✦ 安装使用
+## 安装使用
 
 1. 从上方 [快速下载](#快速下载) 获取最新的 `LockstateFix-v1.0.0.zip` 模块包。
 2. 打开手机上的 **KernelSU / SukiSU / APatch / Magisk** 管理器。
@@ -115,7 +115,7 @@
   <img src="https://metaknee.neocities.org/Blinkies/graphics/gif-longbuterflyblue.gif" alt="Blue Butterfly Divider">
 </div>
 
-## ✦ 工作原理
+## 工作原理
 
 部分环境检测工具会读取系统属性 `ro.secureboot.lockstate`，当该属性值不为 `locked` 时即判定为证书链异常。本模块通过 `resetprop` 将属性安全重写为锁定状态：
 
@@ -139,14 +139,14 @@ resetprop -n ro.secureboot.lockstate locked
   <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
 </div>
 
-## ✦ 致谢与参考
+## 致谢与参考
 
 - **核心属性思路**：酷安 [@JeTeeZnTmaxQwQ](https://www.coolapk.com/feed/73437573?s=MWM0NTlmY2MzNjYyOTBnNmE5NTkxZmF6a1651)
 - **检测参考文档**：[Chunqiu-Detector-Problem-solution](https://github.com/mingzun09/Chunqiu-Detector-Problem-solution)
 - **编写辅助**：Gemini 3.7 Flash
 - **像素动图素材**：[metaknee.neocities.org](https://metaknee.neocities.org/)
 
-## ✦ 交流与联系
+## 交流与联系
 
 | 平台 | 信息 / 入口 |
 | :--- | :--- |
@@ -156,7 +156,7 @@ resetprop -n ro.secureboot.lockstate locked
 | **哔哩哔哩** | [访问个人空间](https://b23.tv/Zks8L7W) |
 | **抖音** | [访问主页](https://v.douyin.com/oFVtoEuk6yQ/) |
 
-## ✦ 开源协议
+## 开源协议
 
 本项目基于 [GPL-3.0 License](LICENSE) 开源。
 
