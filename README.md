@@ -2,10 +2,6 @@
 
 <img src="assets/kirby-banner.svg" alt="Lockstate Fix - 安全启动状态修复模块" width="100%">
 
-<br><br>
-
-<img src="https://metaknee.neocities.org/welcome.gif" alt="Welcome" height="28">
-
 <p>
   专为解决 Android 环境检测（如春秋检测）中「证书链篡改」异常而设计的轻量级 Root 模块。<br>
   通过将 <code>ro.secureboot.lockstate</code> 锁定为 <code>locked</code>，实现 <strong>免重启即时生效</strong> 与 <strong>开机持久化保持</strong>。
@@ -36,15 +32,15 @@
 </p>
 
 <p>
-  ✦ <a href="#快速下载">快速下载</a> ✦
-  <a href="#效果对比">效果对比</a> ✦
-  <a href="#核心特性">核心特性</a> ✦
-  <a href="#安装使用">安装使用</a> ✦
-  <a href="#工作原理">工作原理</a> ✦
-  <a href="#交流与联系">交流与联系</a> ✦
+  <a href="#快速下载">快速下载</a> ·
+  <a href="#效果对比">效果对比</a> ·
+  <a href="#核心特性">核心特性</a> ·
+  <a href="#安装使用">安装使用</a> ·
+  <a href="#工作原理">工作原理</a> ·
+  <a href="#交流与联系">交流与联系</a>
 </p>
 
-<img src="https://metaknee.neocities.org/Blinkies/graphics/gif-longbuterflyblue.gif" alt="Blue Butterfly Divider">
+<img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider" width="423">
 
 </div>
 
@@ -64,10 +60,6 @@
 
 </details>
 
-<div align="center">
-  <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
-</div>
-
 ## 效果对比
 
 <div align="center">
@@ -79,7 +71,7 @@
 </div>
 
 <div align="center">
-  <img src="https://metaknee.neocities.org/Blinkies/graphics/gif-longbuterflyblue.gif" alt="Blue Butterfly Divider">
+  <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider" width="423">
 </div>
 
 ## 核心特性
@@ -97,10 +89,6 @@
 | **系统版本** | Android 9 及以上 |
 | **处理器架构** | ARM64 / ARM / x86_64 |
 
-<div align="center">
-  <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
-</div>
-
 ## 安装使用
 
 1. 从上方 [快速下载](#快速下载) 获取最新的 `LockstateFix-v1.0.0.zip` 模块包。
@@ -112,7 +100,7 @@
 > 如需随时核验锁定状态，可在 Root 管理器的模块卡片中点击 **执行 / Action** 按钮，脚本将自动检测并在未锁定时即时修复。
 
 <div align="center">
-  <img src="https://metaknee.neocities.org/Blinkies/graphics/gif-longbuterflyblue.gif" alt="Blue Butterfly Divider">
+  <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider" width="423">
 </div>
 
 ## 工作原理
@@ -134,10 +122,6 @@ resetprop -n ro.secureboot.lockstate locked
 | `action.sh` | 手动点击 Action | 输出当前属性值，若检测到异常则即时执行修复 |
 
 </details>
-
-<div align="center">
-  <img src="https://metaknee.neocities.org/Blinkies/graphics/heartdiv.gif" alt="Heart Divider">
-</div>
 
 ## 致谢与参考
 
@@ -164,10 +148,10 @@ resetprop -n ro.secureboot.lockstate locked
 
 <br>
 
-<img src="https://metaknee.neocities.org/Blinkies/privacy-is-a-hr.gif" alt="Privacy is a human right">
+<img src="https://metaknee.neocities.org/Blinkies/privacy-is-a-hr.gif" alt="Privacy is a human right" width="88" height="31">
 
 <br><br>
 
-<img src="https://metaknee.neocities.org/Blinkies/graphics/flowerfield.gif" alt="Flower Field Footer">
+<img src="https://metaknee.neocities.org/Blinkies/graphics/flowerfield.gif" alt="Flower Field Footer" width="504">
 
 </div>
